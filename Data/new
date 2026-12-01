@@ -1,1 +1,5 @@
-
+I built a machine learning model to predict customer insurance costs using historical data.
+The project explored how customer age, sex, BMI, smoking status, family size, and region relate to insurance costs. I converted boolean features to numeric values, one-hot encoded the region, and split the data into training and test sets.
+I compared Linear Regression and Random Forest Regression, testing the models with and without feature scaling. Random Forest performed slightly better overall, while scaling improved the reported model performance from 80% to 88%.
+This project was a useful way to practice data preprocessing, model comparison, and the impact of scaling on model performance.
+#MachineLearning #DataScience #Python #Regression #LearningByDoing
