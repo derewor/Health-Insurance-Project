@@ -1,6 +1,9 @@
 # Introduction
 The project aimed at developing a model that predicts the insurance cost of a customer. The historical data used to train the model contained the age, sex, bmi, smoking status, family size and region. 
 
+# Purpose
+Predicting insurance costs can help companies estimate risk, support premium pricing, plan budgets, and make more informed decisions. A model like this should also be checked for accuracy and fairness across customer groups.
+
 # Strategy
 The features containing boolean data type were converted to numerical data type and region containing four unique values were One-Hot encoded into numerical features. The resulting data was splited into train and test samples after the target feature is identified.
 
